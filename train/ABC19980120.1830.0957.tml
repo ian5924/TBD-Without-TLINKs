@@ -62,192 +62,192 @@ At the end of the broadcast <TIMEX3 tid="t1000" type="TIME" value="1998-01-20TEV
 <MAKEINSTANCE aspect="NONE" eiid="ei460" eventID="e66" polarity="POS" pos="VERB" tense="INFINITIVE" />
 <MAKEINSTANCE aspect="NONE" eiid="ei461" eventID="e67" polarity="POS" pos="NOUN" tense="NONE" />
 <MAKEINSTANCE aspect="NONE" eiid="ei462" eventID="e112" polarity="POS" pos="ADJECTIVE" tense="NONE" />
-<TLINK eventInstanceID="ei455" lid="l0" relType="BEFORE" relatedToEventInstance="ei454" />
-<TLINK eventInstanceID="ei415" lid="l1" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei417" lid="l2" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei419" lid="l3" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei419" lid="l4" relType="INCLUDES" relatedToEventInstance="ei415" />
-<TLINK eventInstanceID="ei419" lid="l5" relType="INCLUDES" relatedToEventInstance="ei417" />
-<TLINK eventInstanceID="ei420" lid="l6" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei421" lid="l7" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei420" lid="l8" relType="IS_INCLUDED" relatedToEventInstance="ei419" />
-<TLINK eventInstanceID="ei421" lid="l9" relType="IS_INCLUDED" relatedToEventInstance="ei419" />
-<TLINK eventInstanceID="ei422" lid="l10" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei423" lid="l11" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei424" lid="l12" relType="AFTER" relatedToEventInstance="ei423" />
-<TLINK eventInstanceID="ei425" lid="l13" relType="SIMULTANEOUS" relatedToEventInstance="ei424" />
-<TLINK eventInstanceID="ei426" lid="l14" relType="AFTER" relatedToEventInstance="ei423" />
-<TLINK eventInstanceID="ei429" lid="l15" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei431" lid="l16" relType="IS_INCLUDED" relatedToTime="t94" />
-<TLINK eventInstanceID="ei434" lid="l17" relType="IS_INCLUDED" relatedToEventInstance="ei435" />
-<TLINK eventInstanceID="ei437" lid="l18" relType="SIMULTANEOUS" relatedToEventInstance="ei422" />
-<TLINK eventInstanceID="ei438" lid="l19" relType="AFTER" relatedToEventInstance="ei437" />
-<TLINK eventInstanceID="ei441" lid="l20" relType="BEFORE" relatedToEventInstance="ei439" />
-<TLINK eventInstanceID="ei442" lid="l21" relType="BEFORE" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei443" lid="l22" relType="AFTER" relatedToEventInstance="ei437" />
-<TLINK eventInstanceID="ei443" lid="l23" relType="INCLUDES" relatedToEventInstance="ei423" />
-<TLINK eventInstanceID="ei445" lid="l24" relType="IS_INCLUDED" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei447" lid="l25" relType="BEFORE" relatedToEventInstance="ei448" />
-<TLINK eventInstanceID="ei449" lid="l26" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei449" lid="l27" relType="BEFORE" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei449" lid="l28" relType="BEFORE" relatedToEventInstance="ei451" />
-<TLINK eventInstanceID="ei451" lid="l29" relType="AFTER" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei452" lid="l30" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei456" lid="l31" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei459" lid="l32" relType="AFTER" relatedToEventInstance="ei458" />
-<TLINK eventInstanceID="ei462" lid="l33" relType="AFTER" relatedToEventInstance="ei460" />
-<TLINK eventInstanceID="ei462" lid="l34" relType="AFTER" relatedToEventInstance="ei461" />
-<TLINK eventInstanceID="ei415" lid="l35" relType="BEFORE" relatedToEventInstance="ei416" />
-<TLINK eventInstanceID="ei415" lid="l36" relType="IS_INCLUDED" relatedToEventInstance="ei419" />
-<TLINK eventInstanceID="ei416" lid="l37" relType="AFTER" relatedToEventInstance="ei417" />
-<TLINK eventInstanceID="ei417" lid="l38" relType="IS_INCLUDED" relatedToEventInstance="ei419" />
-<TLINK eventInstanceID="ei418" lid="l39" relType="IS_INCLUDED" relatedToEventInstance="ei419" />
-<TLINK eventInstanceID="ei419" lid="l40" relType="INCLUDES" relatedToEventInstance="ei421" />
-<TLINK eventInstanceID="ei420" lid="l41" relType="BEFORE" relatedToEventInstance="ei422" />
-<TLINK eventInstanceID="ei421" lid="l42" relType="BEFORE" relatedToEventInstance="ei422" />
-<TLINK eventInstanceID="ei422" lid="l43" relType="BEFORE" relatedToEventInstance="ei423" />
-<TLINK eventInstanceID="ei425" lid="l44" relType="AFTER" relatedToEventInstance="ei429" />
-<TLINK eventInstanceID="ei425" lid="l45" relType="AFTER" relatedToEventInstance="ei430" />
-<TLINK eventInstanceID="ei426" lid="l46" relType="AFTER" relatedToEventInstance="ei429" />
-<TLINK eventInstanceID="ei426" lid="l47" relType="AFTER" relatedToEventInstance="ei430" />
-<TLINK eventInstanceID="ei426" lid="l48" relType="AFTER" relatedToTime="t94" />
-<TLINK eventInstanceID="ei426" lid="l49" relType="AFTER" relatedToEventInstance="ei431" />
-<TLINK eventInstanceID="ei429" lid="l50" relType="IS_INCLUDED" relatedToTime="t94" />
-<TLINK eventInstanceID="ei430" lid="l51" relType="IS_INCLUDED" relatedToTime="t94" />
-<TLINK eventInstanceID="ei431" lid="l52" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei434" lid="l53" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei434" lid="l54" relType="INCLUDES" relatedToEventInstance="ei437" />
-<TLINK eventInstanceID="ei434" lid="l55" relType="INCLUDES" relatedToEventInstance="ei438" />
-<TLINK eventInstanceID="ei434" lid="l56" relType="INCLUDES" relatedToEventInstance="ei439" />
-<TLINK eventInstanceID="ei435" lid="l57" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei435" lid="l58" relType="INCLUDES" relatedToEventInstance="ei437" />
-<TLINK eventInstanceID="ei435" lid="l59" relType="INCLUDES" relatedToEventInstance="ei438" />
-<TLINK eventInstanceID="ei435" lid="l60" relType="INCLUDES" relatedToEventInstance="ei439" />
-<TLINK eventInstanceID="ei437" lid="l61" relType="BEFORE" relatedToEventInstance="ei438" />
-<TLINK eventInstanceID="ei437" lid="l62" relType="BEFORE" relatedToEventInstance="ei439" />
-<TLINK eventInstanceID="ei437" lid="l63" relType="BEFORE" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei437" lid="l64" relType="BEFORE" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei438" lid="l65" relType="INCLUDES" relatedToEventInstance="ei439" />
-<TLINK eventInstanceID="ei439" lid="l66" relType="IS_INCLUDED" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei441" lid="l67" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei442" lid="l68" relType="BEFORE" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei442" lid="l69" relType="BEFORE" relatedToEventInstance="ei447" />
-<TLINK eventInstanceID="ei442" lid="l70" relType="BEFORE" relatedToEventInstance="ei448" />
-<TLINK eventInstanceID="ei443" lid="l71" relType="BEFORE" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei443" lid="l72" relType="BEFORE" relatedToEventInstance="ei447" />
-<TLINK eventInstanceID="ei443" lid="l73" relType="BEFORE" relatedToEventInstance="ei448" />
-<TLINK eventInstanceID="ei444" lid="l74" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei444" lid="l75" relType="INCLUDES" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei444" lid="l76" relType="INCLUDES" relatedToEventInstance="ei447" />
-<TLINK eventInstanceID="ei445" lid="l77" relType="BEFORE" relatedToEventInstance="ei448" />
-<TLINK eventInstanceID="ei448" lid="l78" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei450" lid="l79" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei451" lid="l80" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei452" lid="l81" relType="BEFORE" relatedToEventInstance="ei454" />
-<TLINK eventInstanceID="ei452" lid="l82" relType="IS_INCLUDED" relatedToEventInstance="ei455" />
-<TLINK eventInstanceID="ei452" lid="l83" relType="BEFORE" relatedToEventInstance="ei456" />
-<TLINK eventInstanceID="ei453" lid="l84" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei453" lid="l85" relType="IS_INCLUDED" relatedToEventInstance="ei455" />
-<TLINK eventInstanceID="ei454" lid="l86" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei454" lid="l87" relType="IS_INCLUDED" relatedToEventInstance="ei455" />
-<TLINK eventInstanceID="ei455" lid="l88" relType="INCLUDES" relatedToTime="t0" />
-<TLINK eventInstanceID="ei458" lid="l89" relType="BEFORE" relatedToEventInstance="ei460" />
-<TLINK eventInstanceID="ei458" lid="l90" relType="SIMULTANEOUS" relatedToEventInstance="ei461" />
-<TLINK eventInstanceID="ei459" lid="l91" relType="BEFORE" relatedToEventInstance="ei460" />
-<TLINK eventInstanceID="ei460" lid="l92" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei460" lid="l93" relType="AFTER" relatedToEventInstance="ei461" />
 
-<TLINK eventInstanceID="ei415" lid="l94" relType="NONE" relatedToEventInstance="ei417" />
-<TLINK eventInstanceID="ei415" lid="l95" relType="NONE" relatedToEventInstance="ei418" />
-<TLINK eventInstanceID="ei416" lid="l96" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei416" lid="l97" relType="NONE" relatedToEventInstance="ei418" />
-<TLINK eventInstanceID="ei416" lid="l98" relType="NONE" relatedToEventInstance="ei419" />
-<TLINK eventInstanceID="ei417" lid="l99" relType="NONE" relatedToEventInstance="ei418" />
-<TLINK eventInstanceID="ei418" lid="l100" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei419" lid="l101" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei419" lid="l102" relType="NONE" relatedToEventInstance="ei420" />
-<TLINK eventInstanceID="ei420" lid="l103" relType="NONE" relatedToEventInstance="ei421" />
-<TLINK eventInstanceID="ei420" lid="l104" relType="NONE" relatedToEventInstance="ei423" />
-<TLINK eventInstanceID="ei421" lid="l105" relType="NONE" relatedToEventInstance="ei423" />
-<TLINK eventInstanceID="ei422" lid="l106" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei423" lid="l107" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei424" lid="l108" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei424" lid="l109" relType="NONE" relatedToEventInstance="ei425" />
-<TLINK eventInstanceID="ei425" lid="l110" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei425" lid="l111" relType="NONE" relatedToEventInstance="ei426" />
-<TLINK eventInstanceID="ei426" lid="l112" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei426" lid="l113" relType="NONE" relatedToEventInstance="ei432" />
-<TLINK eventInstanceID="ei429" lid="l114" relType="NONE" relatedToEventInstance="ei430" />
-<TLINK eventInstanceID="ei429" lid="l115" relType="NONE" relatedToEventInstance="ei431" />
-<TLINK eventInstanceID="ei429" lid="l116" relType="NONE" relatedToEventInstance="ei432" />
-<TLINK eventInstanceID="ei430" lid="l117" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei430" lid="l118" relType="NONE" relatedToEventInstance="ei431" />
-<TLINK eventInstanceID="ei430" lid="l119" relType="NONE" relatedToEventInstance="ei432" />
-<TLINK lid="l120" relType="NONE" relatedToTime="t0" timeID="t94" />
-<TLINK lid="l121" relType="NONE" relatedToEventInstance="ei431" timeID="t94" />
-<TLINK lid="l122" relType="NONE" relatedToEventInstance="ei432" timeID="t94" />
-<TLINK lid="l123" relType="NONE" relatedToEventInstance="ei434" timeID="t94" />
-<TLINK lid="l124" relType="NONE" relatedToEventInstance="ei435" timeID="t94" />
-<TLINK eventInstanceID="ei431" lid="l125" relType="NONE" relatedToEventInstance="ei432" />
-<TLINK eventInstanceID="ei431" lid="l126" relType="NONE" relatedToEventInstance="ei434" />
-<TLINK eventInstanceID="ei431" lid="l127" relType="NONE" relatedToEventInstance="ei435" />
-<TLINK eventInstanceID="ei432" lid="l128" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei432" lid="l129" relType="NONE" relatedToEventInstance="ei434" />
-<TLINK eventInstanceID="ei432" lid="l130" relType="NONE" relatedToEventInstance="ei435" />
-<TLINK eventInstanceID="ei434" lid="l131" relType="NONE" relatedToEventInstance="ei441" />
-<TLINK eventInstanceID="ei435" lid="l132" relType="NONE" relatedToEventInstance="ei441" />
-<TLINK eventInstanceID="ei437" lid="l133" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei437" lid="l134" relType="NONE" relatedToEventInstance="ei441" />
-<TLINK eventInstanceID="ei437" lid="l135" relType="NONE" relatedToEventInstance="ei442" />
-<TLINK eventInstanceID="ei437" lid="l136" relType="NONE" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei438" lid="l137" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei438" lid="l138" relType="NONE" relatedToEventInstance="ei441" />
-<TLINK eventInstanceID="ei438" lid="l139" relType="NONE" relatedToEventInstance="ei442" />
-<TLINK eventInstanceID="ei438" lid="l140" relType="NONE" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei438" lid="l141" relType="NONE" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei438" lid="l142" relType="NONE" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei439" lid="l143" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei439" lid="l144" relType="NONE" relatedToEventInstance="ei441" />
-<TLINK eventInstanceID="ei439" lid="l145" relType="NONE" relatedToEventInstance="ei442" />
-<TLINK eventInstanceID="ei439" lid="l146" relType="NONE" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei439" lid="l147" relType="NONE" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei441" lid="l148" relType="NONE" relatedToEventInstance="ei442" />
-<TLINK eventInstanceID="ei441" lid="l149" relType="NONE" relatedToEventInstance="ei443" />
-<TLINK eventInstanceID="ei441" lid="l150" relType="NONE" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei441" lid="l151" relType="NONE" relatedToEventInstance="ei445" />
-<TLINK eventInstanceID="ei442" lid="l152" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei442" lid="l153" relType="NONE" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei443" lid="l154" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei443" lid="l155" relType="NONE" relatedToEventInstance="ei444" />
-<TLINK eventInstanceID="ei444" lid="l156" relType="NONE" relatedToEventInstance="ei448" />
-<TLINK eventInstanceID="ei445" lid="l157" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei445" lid="l158" relType="NONE" relatedToEventInstance="ei447" />
-<TLINK eventInstanceID="ei447" lid="l159" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei447" lid="l160" relType="NONE" relatedToEventInstance="ei449" />
-<TLINK eventInstanceID="ei447" lid="l161" relType="NONE" relatedToEventInstance="ei450" />
-<TLINK eventInstanceID="ei447" lid="l162" relType="NONE" relatedToEventInstance="ei451" />
-<TLINK eventInstanceID="ei448" lid="l163" relType="NONE" relatedToEventInstance="ei449" />
-<TLINK eventInstanceID="ei448" lid="l164" relType="NONE" relatedToEventInstance="ei450" />
-<TLINK eventInstanceID="ei448" lid="l165" relType="NONE" relatedToEventInstance="ei451" />
-<TLINK eventInstanceID="ei449" lid="l166" relType="NONE" relatedToEventInstance="ei450" />
-<TLINK eventInstanceID="ei450" lid="l167" relType="NONE" relatedToEventInstance="ei451" />
-<TLINK eventInstanceID="ei452" lid="l168" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei452" lid="l169" relType="NONE" relatedToEventInstance="ei453" />
-<TLINK eventInstanceID="ei453" lid="l170" relType="NONE" relatedToEventInstance="ei454" />
-<TLINK eventInstanceID="ei453" lid="l171" relType="NONE" relatedToEventInstance="ei456" />
-<TLINK eventInstanceID="ei454" lid="l172" relType="NONE" relatedToEventInstance="ei456" />
-<TLINK eventInstanceID="ei455" lid="l173" relType="NONE" relatedToEventInstance="ei456" />
-<TLINK eventInstanceID="ei456" lid="l174" relType="NONE" relatedToEventInstance="ei458" />
-<TLINK eventInstanceID="ei456" lid="l175" relType="NONE" relatedToEventInstance="ei459" />
-<TLINK eventInstanceID="ei456" lid="l176" relType="NONE" relatedToEventInstance="ei460" />
-<TLINK eventInstanceID="ei458" lid="l177" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei458" lid="l178" relType="NONE" relatedToEventInstance="ei459" />
-<TLINK eventInstanceID="ei458" lid="l179" relType="NONE" relatedToEventInstance="ei462" />
-<TLINK eventInstanceID="ei459" lid="l180" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei459" lid="l181" relType="NONE" relatedToEventInstance="ei461" />
-<TLINK eventInstanceID="ei459" lid="l182" relType="NONE" relatedToEventInstance="ei462" />
-<TLINK eventInstanceID="ei460" lid="l183" relType="NONE" relatedToEventInstance="ei462" />
-<TLINK eventInstanceID="ei461" lid="l184" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei461" lid="l185" relType="NONE" relatedToEventInstance="ei462" />
-<TLINK eventInstanceID="ei462" lid="l186" relType="NONE" relatedToTime="t0" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </TimeML>

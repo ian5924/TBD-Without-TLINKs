@@ -16,63 +16,63 @@ MOSCOW (AP)_ The mayor of Moscow has <EVENT class="OCCURRENCE" eid="e1">allocate
 <MAKEINSTANCE aspect="PERFECTIVE" eiid="ei113" eventID="e9" polarity="POS" pos="VERB" tense="PRESENT" />
 <MAKEINSTANCE aspect="NONE" eiid="ei114" eventID="e10" polarity="POS" pos="VERB" tense="PAST" />
 <MAKEINSTANCE aspect="NONE" eiid="ei115" eventID="e79" polarity="POS" pos="NOUN" tense="NONE" />
-<TLINK eventInstanceID="ei115" lid="l0" relType="INCLUDES" relatedToEventInstance="ei114" />
-<TLINK eventInstanceID="ei109" lid="l1" relType="SIMULTANEOUS" relatedToEventInstance="ei110" />
-<TLINK eventInstanceID="ei111" lid="l2" relType="BEFORE" relatedToEventInstance="ei112" />
-<TLINK eventInstanceID="ei110" lid="l3" relType="BEFORE" relatedToTime="t15" />
-<TLINK eventInstanceID="ei108" lid="l4" relType="BEFORE" relatedToEventInstance="ei104" />
-<TLINK eventInstanceID="ei111" lid="l5" relType="BEFORE" relatedToTime="t16" />
-<TLINK eventInstanceID="ei114" lid="l6" relType="IS_INCLUDED" relatedToTime="t16" />
-<TLINK eventInstanceID="ei113" lid="l7" relType="INCLUDES" relatedToTime="t16" />
-<TLINK eventInstanceID="ei113" lid="l8" relType="AFTER" relatedToEventInstance="ei111" />
-<TLINK eventInstanceID="ei113" lid="l9" relType="AFTER" relatedToEventInstance="ei114" />
-<TLINK eventInstanceID="ei104" lid="l10" relType="BEFORE" relatedToEventInstance="ei116" />
-<TLINK eventInstanceID="ei104" lid="l11" relType="BEFORE" relatedToEventInstance="ei107" />
-<TLINK eventInstanceID="ei104" lid="l12" relType="AFTER" relatedToEventInstance="ei108" />
-<TLINK eventInstanceID="ei104" lid="l13" relType="BEFORE" relatedToEventInstance="ei109" />
-<TLINK eventInstanceID="ei104" lid="l14" relType="BEFORE" relatedToEventInstance="ei110" />
-<TLINK eventInstanceID="ei104" lid="l15" relType="AFTER" relatedToEventInstance="ei111" />
-<TLINK eventInstanceID="ei116" lid="l16" relType="AFTER" relatedToEventInstance="ei108" />
-<TLINK eventInstanceID="ei116" lid="l17" relType="AFTER" relatedToEventInstance="ei111" />
-<TLINK eventInstanceID="ei107" lid="l18" relType="AFTER" relatedToTime="t0" />
-<TLINK eventInstanceID="ei107" lid="l19" relType="AFTER" relatedToEventInstance="ei108" />
-<TLINK eventInstanceID="ei107" lid="l20" relType="AFTER" relatedToEventInstance="ei109" />
-<TLINK eventInstanceID="ei107" lid="l21" relType="AFTER" relatedToEventInstance="ei110" />
-<TLINK eventInstanceID="ei107" lid="l22" relType="AFTER" relatedToTime="t15" />
-<TLINK eventInstanceID="ei107" lid="l23" relType="AFTER" relatedToEventInstance="ei111" />
-<TLINK eventInstanceID="ei108" lid="l24" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei108" lid="l25" relType="BEFORE" relatedToEventInstance="ei109" />
-<TLINK eventInstanceID="ei108" lid="l26" relType="BEFORE" relatedToEventInstance="ei110" />
-<TLINK eventInstanceID="ei108" lid="l27" relType="BEFORE" relatedToTime="t15" />
-<TLINK eventInstanceID="ei109" lid="l28" relType="IS_INCLUDED" relatedToTime="t0" />
-<TLINK eventInstanceID="ei109" lid="l29" relType="IS_INCLUDED" relatedToTime="t15" />
-<TLINK eventInstanceID="ei109" lid="l30" relType="AFTER" relatedToEventInstance="ei111" />
-<TLINK eventInstanceID="ei110" lid="l31" relType="IS_INCLUDED" relatedToTime="t0" />
-<TLINK eventInstanceID="ei110" lid="l32" relType="AFTER" relatedToEventInstance="ei111" />
-<TLINK lid="l33" relType="SIMULTANEOUS" relatedToTime="t0" timeID="t15" />
-<TLINK lid="l34" relType="AFTER" relatedToEventInstance="ei111" timeID="t15" />
-<TLINK eventInstanceID="ei111" lid="l35" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei112" lid="l36" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei112" lid="l37" relType="AFTER" relatedToEventInstance="ei114" />
-<TLINK eventInstanceID="ei113" lid="l38" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei114" lid="l39" relType="BEFORE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei115" lid="l40" relType="BEFORE" relatedToTime="t0" />
-<TLINK lid="l41" relType="BEFORE" relatedToTime="t0" timeID="t16" />
 
-<TLINK eventInstanceID="ei104" lid="l42" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei104" lid="l43" relType="NONE" relatedToTime="t15" />
-<TLINK eventInstanceID="ei116" lid="l44" relType="NONE" relatedToTime="t0" />
-<TLINK eventInstanceID="ei116" lid="l45" relType="NONE" relatedToEventInstance="ei107" />
-<TLINK eventInstanceID="ei116" lid="l46" relType="NONE" relatedToEventInstance="ei109" />
-<TLINK eventInstanceID="ei116" lid="l47" relType="NONE" relatedToEventInstance="ei110" />
-<TLINK eventInstanceID="ei116" lid="l48" relType="NONE" relatedToTime="t15" />
-<TLINK eventInstanceID="ei108" lid="l49" relType="NONE" relatedToEventInstance="ei111" />
-<TLINK eventInstanceID="ei109" lid="l50" relType="NONE" relatedToEventInstance="ei110" />
-<TLINK eventInstanceID="ei112" lid="l51" relType="NONE" relatedToEventInstance="ei113" />
-<TLINK eventInstanceID="ei112" lid="l52" relType="NONE" relatedToEventInstance="ei115" />
-<TLINK eventInstanceID="ei112" lid="l53" relType="NONE" relatedToTime="t16" />
-<TLINK eventInstanceID="ei113" lid="l54" relType="NONE" relatedToEventInstance="ei115" />
-<TLINK eventInstanceID="ei113" lid="l55" relType="NONE" relatedToTime="t16" />
-<TLINK eventInstanceID="ei114" lid="l56" relType="NONE" relatedToEventInstance="ei115" />
-<TLINK eventInstanceID="ei115" lid="l57" relType="NONE" relatedToTime="t16" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </TimeML>
